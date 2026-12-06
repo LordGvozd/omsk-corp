@@ -5,3 +5,12 @@
 # Godot temporary import artifacts
 ~*
 *.tmp
+
+# Builds and artifacts (публикуются в GitHub Releases)
+build/
+
+# Временные скрипты проверки
+/test_*.gd
+/test_*.gd.uid
+/capture_shots.gd
+/capture_shots.gd.uid

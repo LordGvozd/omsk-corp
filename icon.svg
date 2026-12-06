@@ -1,1 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128"><rect width="124" height="124" x="2" y="2" fill="#363d52" stroke="#212532" stroke-width="4" rx="14"/><g fill="#fff" transform="translate(12.322 12.322)scale(.101)"><path d="M105 673v33q407 354 814 0v-33z"/><path fill="#478cbf" d="m105 673 152 14q12 1 15 14l4 67 132 10 8-61q2-11 15-15h162q13 4 15 15l8 61 132-10 4-67q3-13 15-14l152-14V427q30-39 56-81-35-59-83-108-43 20-82 47-40-37-88-64 7-51 8-102-59-28-123-42-26 43-46 89-49-7-98 0-20-46-46-89-64 14-123 42 1 51 8 102-48 27-88 64-39-27-82-47-48 49-83 108 26 42 56 81zm0 33v39c0 276 813 276 814 0v-39l-134 12-5 69q-2 10-14 13l-162 11q-12 0-16-11l-10-65H446l-10 65q-4 11-16 11l-162-11q-12-3-14-13l-5-69z"/><path d="M483 600c0 34 58 34 58 0v-86c0-34-58-34-58 0z"/><circle cx="725" cy="526" r="90"/><circle cx="299" cy="526" r="90"/></g><g fill="#414042" transform="translate(12.322 12.322)scale(.101)"><circle cx="307" cy="532" r="60"/><circle cx="717" cy="532" r="60"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16303D"/>
+      <stop offset="1" stop-color="#0B161D"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A5DCF0"/>
+      <stop offset="1" stop-color="#4E93AE"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2D9B83"/>
+      <stop offset="0.5" stop-color="#D6A52C"/>
+      <stop offset="1" stop-color="#D45B55"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Корпус -->
+  <rect x="16" y="16" width="480" height="480" rx="96" fill="url(#bg)"/>
+  <rect x="16" y="16" width="480" height="480" rx="96" fill="none" stroke="#3F5C6A" stroke-width="4"/>
+
+  <!-- Сетка карты -->
+  <g stroke="#223D4B" stroke-width="2" opacity="0.85">
+    <path d="M96 96h320M96 176h320M96 256h320M96 336h320M96 416h320"/>
+    <path d="M96 96v320M176 96v320M256 96v320M336 96v320M416 96v320"/>
+  </g>
+
+  <!-- Река -->
+  <path d="M64 350 C140 300 176 372 256 320 S 380 250 448 292"
+        fill="none" stroke="#398EAD" stroke-width="26" stroke-linecap="round" opacity="0.9"/>
+
+  <!-- Дороги -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M96 240 C160 208 192 264 256 232 S 352 176 416 200"
+          stroke="url(#road)" stroke-width="14"/>
+    <path d="M200 96 C216 160 176 208 196 272 S 236 368 216 416"
+          stroke="#7A9AA8" stroke-width="9"/>
+  </g>
+
+  <!-- Светофор -->
+  <g transform="translate(316 300)">
+    <rect x="-24" y="-92" width="48" height="128" rx="16" fill="#1B2F3A" stroke="#4E7383" stroke-width="3"/>
+    <circle cx="0" cy="-62" r="11" fill="#D45B55"/>
+    <circle cx="0" cy="-26" r="11" fill="#D6A52C"/>
+    <circle cx="0" cy="10" r="11" fill="#2D9B83"/>
+    <circle cx="0" cy="10" r="18" fill="#2D9B83" opacity="0.25"/>
+    <path d="M0 36v34" stroke="#4E7383" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Маркер -->
+  <g transform="translate(196 176)">
+    <circle r="26" fill="url(#accent)"/>
+    <circle r="26" fill="none" stroke="#D5F5FF" stroke-width="3"/>
+    <circle r="9" fill="#0F1C24"/>
+  </g>
+
+  <!-- Угловые метки -->
+  <g stroke="#6FB6CE" stroke-width="5" stroke-linecap="round" opacity="0.9">
+    <path d="M72 116v-28h28"/>
+    <path d="M440 116v-28h-28"/>
+    <path d="M72 396v28h28"/>
+    <path d="M440 396v28h-28"/>
+  </g>
+</svg>
