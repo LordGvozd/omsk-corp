@@ -13,7 +13,9 @@ var weather_darkness: float = 0.0
 var grid_load: float = 0.0
 
 # Команды, которые Lua-скрипт может менять.
+## Включает фонарь: true — горит, false — выключен.
 var ENV_turn_on: bool = false
+## Яркость фонаря: 0.0–1.0.
 var ENV_brightness: float = 1.0
 
 

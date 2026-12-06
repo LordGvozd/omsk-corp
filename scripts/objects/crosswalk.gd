@@ -15,21 +15,27 @@ var road_width: float = 1.0
 var road_importance: float = 1.0
 
 # Команды, которые выставляет скрипт игрока.
+## Включает пешеходную фазу: true — пешеходы идут, false — стоят.
 var ENV_walk_signal: bool = false
-var ENV_walk_duration: float = 0.0 # Доля часа, отведённая пешеходам: 0.0–1.0
+## Доля часа, отведённая пешеходам: 0.0–1.0.
+var ENV_walk_duration: float = 0.0
 
+## Возвращает количество пешеходов, ожидающих перехода.
 func API_get_pedestrians_count() -> int:
 	return pedestrians
 
 
+## Возвращает количество машин в очереди у перехода.
 func API_get_car_queue() -> int:
 	return car_queue
 
 
+## Возвращает интенсивность потока машин в диапазоне от 0.0 до 1.0.
 func API_get_car_flow() -> float:
 	return car_flow
 
 
+## Возвращает видимость перехода в диапазоне от 0.0 до 1.0.
 func API_get_visibility() -> float:
 	return visibility
 
